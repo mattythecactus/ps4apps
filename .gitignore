@@ -15,9 +15,9 @@ local.properties
 *.o
 eboot.bin
 pkg.gp4
-sce_sys/param.sfo
-sce_module/*.prx
-sce_sys/about/*.sprx
+**/sce_sys/param.sfo
+**/sce_module/*.prx
+**/sce_sys/about/*.sprx
 **/x64/
 
 # Secrets and junk
